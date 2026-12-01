@@ -163,6 +163,7 @@ h3 { font-weight: 500; }
 .submission-group { margin-top: 33px; margin-bottom: 36px; }
 .submission-group > h2 { font-family: inherit; font-size: 10px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
 .paper.submission { padding: 21px 23px; border: 1px solid #65513b; border-radius: 7px; background: #ffbf7a06; }
+.paper.submission + .paper.submission { margin-top: 12px; }
 .submission .venue { color: var(--gold); }
 .submission h3 { font-size: 15px; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 25px; border-top: 1px solid var(--line); padding-block: 26px 30px; }

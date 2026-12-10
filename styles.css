@@ -204,6 +204,14 @@ body { background: var(--paper); }
 .hero-actions .text-link { color: var(--secondary); }
 .portrait { max-width: 260px; aspect-ratio: 3 / 4; border-radius: 2px; border-color: var(--line); background: var(--panel); box-shadow: none; }
 .portrait img { object-position: center; transform: none; }
+.recent-section { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 56px; border-top: 1px solid var(--line); padding-block: 34px 38px; }
+.recent-heading { padding-top: 4px; }
+.recent-heading h2 { font-size: 27px; line-height: 1.25; margin-top: 8px; }
+.recent-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.recent-item { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 20px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.recent-item time { color: var(--secondary); font-size: 13px; line-height: 1.6; font-variant-numeric: tabular-nums; }
+.recent-item p { color: var(--ink); font-size: 15px; line-height: 1.6; }
+.recent-item--upcoming time { color: var(--accent); }
 .background-section { padding-top: 36px; }
 .section-heading { margin-bottom: 24px; }
 .section-heading h2 { font-size: 27px; }
@@ -317,6 +325,11 @@ body { background: var(--paper); }
   .hero-actions { margin-top: 21px; gap: 11px; }
   .primary-link { font-size: 13px; padding: 12px 15px; gap: 15px; }
   .hero-actions .text-link { font-size: 12px; }
+  .recent-section { grid-template-columns: 1fr; gap: 18px; padding-block: 30px 34px; }
+  .recent-heading { padding-top: 0; }
+  .recent-heading h2 { font-size: 26px; margin-top: 4px; }
+  .recent-item { grid-template-columns: 72px minmax(0, 1fr); gap: 14px; }
+  .recent-item p { font-size: 14px; }
   .background-section { padding-top: 31px; }
   .section-heading { gap: 15px; margin-bottom: 24px; }
   .section-heading h2 { font-size: 26px; }

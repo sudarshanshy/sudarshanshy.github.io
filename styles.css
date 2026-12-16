@@ -218,7 +218,11 @@ body { background: var(--paper); }
 .short-bio { color: var(--ink); font-size: 16px; line-height: 1.7; }
 .background-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; }
 .background-logo { width: 100px; height: 60px; flex-basis: 100px; border-color: var(--line); border-radius: 2px; }
-.logo-light, .logo-dark { background: var(--panel); border-color: var(--line); }
+.logo-light { background: var(--panel); border-color: var(--line); }
+.logo-dark { background: #172b3e; border-color: #172b3e; padding-inline: 6px; }
+.company-logos { gap: 6px; padding-inline: 7px; }
+.company-logos .logo-microsoft { width: 22px; height: 22px; flex: 0 0 22px; }
+.company-logos .logo-amazon { width: 58px; max-height: 20px; flex: 0 0 58px; }
 .background-item small { color: var(--secondary); }
 .off-hours > span:nth-child(2), .off-hours > span:nth-child(3) { color: var(--secondary); }
 .page-main { padding-top: 40px; }
